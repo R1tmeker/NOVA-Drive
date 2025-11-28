@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ и контакты | NOVA Drive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">NOVA Drive</div>
+    <nav class="nav">
+      <a href="index.html" class="nav-link">Главная</a>
+      <a href="fleet.html" class="nav-link">Автопарк</a>
+      <a href="about.html" class="nav-link">О нас</a>
+      <a href="faq.html" class="nav-link active">FAQ</a>
+    </nav>
+    <button class="ghost-button" data-open-booking>Оставить заявку</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__content">
+        <p class="eyebrow">FAQ</p>
+        <h1>Отвечаем на популярные вопросы</h1>
+        <p class="lede">Если не нашли ответ, оставьте заявку — менеджер ответит в течение 15 минут.</p>
+        <div class="hero__actions">
+          <button class="button" data-open-booking>Задать вопрос</button>
+          <a class="ghost-button" href="mailto:drive@nova.ru">drive@nova.ru</a>
+        </div>
+      </div>
+      <div class="hero__card">
+        <p class="pill">Контакты</p>
+        <h3>+7 800 555-35-35</h3>
+        <p class="small">Телефон и WhatsApp. Работаем 24/7.</p>
+        <p class="small">Адрес офиса: г. Москва, Пресненская набережная, 12.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section__header">
+        <div>
+          <p class="eyebrow">Частые вопросы</p>
+          <h2>Условия, оплата, залог</h2>
+        </div>
+      </div>
+      <div class="advantages">
+        <article>
+          <h3>Как внести залог?</h3>
+          <p>Мы блокируем депозит на карте или принимаем банковскую гарантию. Сумма зависит от класса авто.</p>
+        </article>
+        <article>
+          <h3>Есть ли лимит пробега?</h3>
+          <p>В суточном тарифе включено 250 км. В месячном — 3 500 км. Безлимит доступен за фиксированную доплату.</p>
+        </article>
+        <article>
+          <h3>Что включено в цену?</h3>
+          <p>КАСКО, ОСАГО, шиномонтаж, круглосуточная поддержка, комплект резины по сезону, чистый салон и полный бак.</p>
+        </article>
+        <article>
+          <h3>Можно ли выезжать в другой регион?</h3>
+          <p>Да, предупредите менеджера. Отметим маршрут в договоре и подключим ассистанс по пути.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section highlight">
+      <div>
+        <p class="eyebrow">Не нашли ответ?</p>
+        <h2>Напишите, мы поможем</h2>
+        <p class="lede">Расскажите о датах, маршруте и модели. Ответим письмом или позвоним как удобнее.</p>
+      </div>
+      <div class="advantages">
+        <article>
+          <h3>Email</h3>
+          <p><a href="mailto:drive@nova.ru">drive@nova.ru</a> — ответим до 15 минут.</p>
+        </article>
+        <article>
+          <h3>Телефон</h3>
+          <p><a href="tel:+78005553535">+7 800 555-35-35</a> — круглосуточно.</p>
+        </article>
+        <article>
+          <h3>Заявка</h3>
+          <p><button class="button button--secondary" data-open-booking>Оставить контакты</button></p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <div class="logo">NOVA Drive</div>
+      <p class="muted">Премиальный прокат автомобилей. Доставка по городу и в аэропорт.</p>
+    </div>
+    <div class="footer__links">
+      <a href="fleet.html">Автопарк</a>
+      <a href="about.html">О компании</a>
+      <a href="faq.html">FAQ</a>
+    </div>
+    <div class="footer__contacts">
+      <a href="tel:+78005553535">+7 800 555-35-35</a>
+      <a href="mailto:drive@nova.ru">drive@nova.ru</a>
+      <button class="ghost-button ghost-button--inline" data-open-booking>Забронировать</button>
+    </div>
+  </footer>
+
+  <div class="modal" id="booking-modal" aria-hidden="true">
+    <div class="modal__overlay" data-close-modal></div>
+    <div class="modal__body">
+      <button class="close" aria-label="Закрыть" data-close-modal>&times;</button>
+      <p class="pill">Бронирование</p>
+      <h3>Оставьте заявку — подтвердим за 15 минут</h3>
+      <form id="booking-form" class="form">
+        <label>
+          ФИО
+          <input type="text" name="fullName" placeholder="Иванов Иван Иванович" required>
+        </label>
+        <div class="form__row">
+          <label>
+            Дата начала
+            <input type="date" name="startDate" id="startDate" required>
+          </label>
+          <label>
+            Дата окончания
+            <input type="date" name="endDate" id="endDate" required>
+          </label>
+        </div>
+        <div class="form__row">
+          <label>
+            Телефон
+            <input type="tel" name="phone" placeholder="+7 (999) 000-00-00" required>
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@email.ru" required>
+          </label>
+        </div>
+        <label>
+          Автомобиль
+          <select name="car">
+            <option value="Mercedes-Benz E-Class">Mercedes-Benz E-Class</option>
+            <option value="Tesla Model Y">Tesla Model Y</option>
+            <option value="BMW X5">BMW X5</option>
+            <option value="Toyota Camry">Toyota Camry</option>
+            <option value="Porsche 911 Carrera">Porsche 911 Carrera</option>
+            <option value="Volkswagen Multivan">Volkswagen Multivan</option>
+          </select>
+        </label>
+        <label>
+          Комментарий к заказу (опционально)
+          <textarea name="comment" rows="3" placeholder="Нужна доставка к аэропорту, завтра к 10:00"></textarea>
+        </label>
+        <button type="submit" class="button button--full">Отправить заявку</button>
+        <p class="form__note">Нажимая кнопку, вы соглашаетесь с политикой обработки персональных данных.</p>
+        <p class="form__success" id="form-success" hidden>Заявка отправлена. Менеджер свяжется с вами в течение 15 минут.</p>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

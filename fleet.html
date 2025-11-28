@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Автопарк | NOVA Drive</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">NOVA Drive</div>
+    <nav class="nav">
+      <a href="index.html" class="nav-link">Главная</a>
+      <a href="fleet.html" class="nav-link active">Автопарк</a>
+      <a href="about.html" class="nav-link">О нас</a>
+      <a href="faq.html" class="nav-link">FAQ</a>
+    </nav>
+    <button class="ghost-button" data-open-booking>Оставить заявку</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__content">
+        <p class="eyebrow">Автопарк</p>
+        <h1>Выбирайте категорию — мы привезём автомобиль в нужное место</h1>
+        <p class="lede">Все машины проходят предпродажную подготовку перед выдачей: чистый салон, полный бак, диагностика ходовой и электроники.</p>
+        <div class="tags">
+          <span>Седаны</span>
+          <span>Кроссоверы</span>
+          <span>Спорт</span>
+          <span>Электро</span>
+          <span>Минивэны</span>
+        </div>
+        <div class="hero__actions">
+          <button class="button" data-open-booking>Забронировать</button>
+          <a class="ghost-button" href="about.html">Подробнее о сервисе</a>
+        </div>
+      </div>
+      <div class="hero__card">
+        <p class="pill pill--accent">Доступность</p>
+        <h3>Авто, доступные сегодня</h3>
+        <p class="small">Каждый день обновляем список доступных машин в приложении и на сайте.</p>
+        <ul class="checklist">
+          <li>Бронирование слота выдачи</li>
+          <li>Подготовка и предзаправка</li>
+          <li>Чат с персональным менеджером</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section__header">
+        <div>
+          <p class="eyebrow">Популярные категории</p>
+          <h2>Бизнес, электро и семейные</h2>
+        </div>
+      </div>
+      <div class="car-grid">
+        <article class="car-card">
+          <div class="car-card__top">
+            <span class="pill">Business</span>
+            <span class="price">от 8 900 ₽/сутки</span>
+          </div>
+          <img src="https://images.unsplash.com/photo-1542367597-8849bfa7c14a?auto=format&fit=crop&w=1200&q=80" alt="BMW 5 Series" class="car-card__image">
+          <h3>BMW 5 Series</h3>
+          <p class="muted">Седан · 249 л.с. · xDrive</p>
+          <details class="models">
+            <summary>Модели и комплектации</summary>
+            <ul>
+              <li>530i M Sport · Laserlight</li>
+              <li>520d xDrive · Harman/Kardon</li>
+              <li>530e · гибрид · Shadowline</li>
+            </ul>
+          </details>
+          <button class="button" data-book-btn data-car="BMW 5 Series" data-price="8 900 ₽">Забронировать</button>
+        </article>
+
+        <article class="car-card">
+          <div class="car-card__top">
+            <span class="pill pill--accent">Electric</span>
+            <span class="price">от 6 900 ₽/сутки</span>
+          </div>
+          <img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=1200&q=80&sat=-70" alt="Audi e-tron" class="car-card__image">
+          <h3>Audi e-tron</h3>
+          <p class="muted">Кроссовер · quattro · 436 км</p>
+          <details class="models">
+            <summary>Модели и комплектации</summary>
+            <ul>
+              <li>e-tron 55 quattro · S line</li>
+              <li>e-tron 50 quattro · panorama</li>
+              <li>Q8 e-tron · Launch Edition</li>
+            </ul>
+          </details>
+          <button class="button" data-book-btn data-car="Audi e-tron" data-price="6 900 ₽">Забронировать</button>
+        </article>
+
+        <article class="car-card">
+          <div class="car-card__top">
+            <span class="pill">SUV</span>
+            <span class="price">от 5 900 ₽/сутки</span>
+          </div>
+          <img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=1200&q=80&sat=-40" alt="Volvo XC60" class="car-card__image">
+          <h3>Volvo XC60</h3>
+          <p class="muted">Полный привод · Pilot Assist</p>
+          <details class="models">
+            <summary>Модели и комплектации</summary>
+            <ul>
+              <li>XC60 B5 AWD · Inscription</li>
+              <li>XC60 Recharge · Plug-in Hybrid</li>
+              <li>XC60 B6 AWD · R-Design</li>
+            </ul>
+          </details>
+          <button class="button" data-book-btn data-car="Volvo XC60" data-price="5 900 ₽">Забронировать</button>
+        </article>
+
+        <article class="car-card">
+          <div class="car-card__top">
+            <span class="pill">Van</span>
+            <span class="price">от 6 200 ₽/сутки</span>
+          </div>
+          <img src="https://images.unsplash.com/photo-1502877828070-33b167ad6860?auto=format&fit=crop&w=1200&q=80" alt="Mercedes-Benz V-Class" class="car-card__image">
+          <h3>Mercedes-Benz V-Class</h3>
+          <p class="muted">Минивэн · 7 мест · дизель</p>
+          <details class="models">
+            <summary>Модели и комплектации</summary>
+            <ul>
+              <li>V 250 d Avantgarde · Long</li>
+              <li>V 220 d Exclusive · 4MATIC</li>
+              <li>EQV 300 · электроминивэн</li>
+            </ul>
+          </details>
+          <button class="button" data-book-btn data-car="Mercedes-Benz V-Class" data-price="6 200 ₽">Забронировать</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="section highlight">
+      <div>
+        <p class="eyebrow">Тарифы</p>
+        <h2>Гибкие условия под разные поездки</h2>
+        <p class="lede">Бронь на сутки, уикенд, неделю или месяц. Чем дольше — тем выгоднее. Для корпоративных клиентов — единый биллинг.</p>
+      </div>
+      <div class="advantages">
+        <article>
+          <h3>Суточный</h3>
+          <p>Идеально для деловых поездок. Минимум 1 сутки, 250 км пробега включено.</p>
+        </article>
+        <article>
+          <h3>Выходные</h3>
+          <p>Выдача в пятницу, возврат в понедельник. Бонус — бесплатная доставка в пределах города.</p>
+        </article>
+        <article>
+          <h3>Месячный</h3>
+          <p>Подписка на 30+ дней. Замена авто в течение срока аренды без доплат.</p>
+        </article>
+        <article>
+          <h3>Корпоратив</h3>
+          <p>Отчетные документы, персональный менеджер и тарифы под мероприятия и трансферы.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <div class="logo">NOVA Drive</div>
+      <p class="muted">Премиальный прокат автомобилей. Доставка по городу и в аэропорт.</p>
+    </div>
+    <div class="footer__links">
+      <a href="fleet.html">Автопарк</a>
+      <a href="about.html">О компании</a>
+      <a href="faq.html">FAQ</a>
+    </div>
+    <div class="footer__contacts">
+      <a href="tel:+78005553535">+7 800 555-35-35</a>
+      <a href="mailto:drive@nova.ru">drive@nova.ru</a>
+      <button class="ghost-button ghost-button--inline" data-open-booking>Забронировать</button>
+    </div>
+  </footer>
+
+  <div class="modal" id="booking-modal" aria-hidden="true">
+    <div class="modal__overlay" data-close-modal></div>
+    <div class="modal__body">
+      <button class="close" aria-label="Закрыть" data-close-modal>&times;</button>
+      <p class="pill">Бронирование</p>
+      <h3>Оставьте заявку — подтвердим за 15 минут</h3>
+      <form id="booking-form" class="form">
+        <label>
+          ФИО
+          <input type="text" name="fullName" placeholder="Иванов Иван Иванович" required>
+        </label>
+        <div class="form__row">
+          <label>
+            Дата начала
+            <input type="date" name="startDate" id="startDate" required>
+          </label>
+          <label>
+            Дата окончания
+            <input type="date" name="endDate" id="endDate" required>
+          </label>
+        </div>
+        <div class="form__row">
+          <label>
+            Телефон
+            <input type="tel" name="phone" placeholder="+7 (999) 000-00-00" required>
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@email.ru" required>
+          </label>
+        </div>
+        <label>
+          Автомобиль
+          <select name="car">
+            <option value="BMW 5 Series">BMW 5 Series</option>
+            <option value="Audi e-tron">Audi e-tron</option>
+            <option value="Volvo XC60">Volvo XC60</option>
+            <option value="Mercedes-Benz V-Class">Mercedes-Benz V-Class</option>
+            <option value="Mercedes-Benz E-Class">Mercedes-Benz E-Class</option>
+            <option value="Tesla Model Y">Tesla Model Y</option>
+            <option value="BMW X5">BMW X5</option>
+            <option value="Toyota Camry">Toyota Camry</option>
+            <option value="Porsche 911 Carrera">Porsche 911 Carrera</option>
+            <option value="Volkswagen Multivan">Volkswagen Multivan</option>
+          </select>
+        </label>
+        <label>
+          Комментарий к заказу (опционально)
+          <textarea name="comment" rows="3" placeholder="Нужна доставка к аэропорту, завтра к 10:00"></textarea>
+        </label>
+        <button type="submit" class="button button--full">Отправить заявку</button>
+        <p class="form__note">Нажимая кнопку, вы соглашаетесь с политикой обработки персональных данных.</p>
+        <p class="form__success" id="form-success" hidden>Заявка отправлена. Менеджер свяжется с вами в течение 15 минут.</p>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NOVA Drive — Автопрокат премиум-класса</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">NOVA Drive</div>
+    <nav class="nav">
+      <a href="index.html" class="nav-link active">Главная</a>
+      <a href="fleet.html" class="nav-link">Автопарк</a>
+      <a href="about.html" class="nav-link">О нас</a>
+      <a href="faq.html" class="nav-link">FAQ</a>
+    </nav>
+    <button class="ghost-button" data-open-booking>Оставить заявку</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__content">
+        <p class="eyebrow">Прокат без очередей · 24/7 выдача</p>
+        <h1>Автомобили бизнес‑класса за 2 минуты — забронируйте онлайн</h1>
+        <p class="lede">Доставим авто к нужной локации в день обращения. Страховка, полный бак и чистый салон включены.</p>
+        <div class="hero__actions">
+          <a class="button" href="#cars">Посмотреть авто</a>
+          <button class="ghost-button" data-open-booking>Подобрать под задачу</button>
+        </div>
+        <div class="stats">
+          <div><strong>140+</strong><span>машин в наличии</span></div>
+          <div><strong>12</strong><span>городов доставки</span></div>
+          <div><strong>4.9</strong><span>оценка клиентов</span></div>
+        </div>
+      </div>
+      <div class="hero__card">
+        <p class="pill">Гибкие тарифы</p>
+        <h3>Длинные и короткие аренды</h3>
+        <p class="small">Подберем тариф под поездку: сутки, неделя, корпоративный контракт или подписка на месяц.</p>
+        <ul class="checklist">
+          <li>КАСКО и ОСАГО в цене</li>
+          <li>Онлайн-оформление договора</li>
+          <li>Смена авто без доплат при долгой аренде</li>
+        </ul>
+        <button class="button button--secondary" data-open-booking>Получить предложение</button>
+      </div>
+    </section>
+
+    <section id="cars" class="section">
+      <div class="section__header">
+        <div>
+          <p class="eyebrow">Доступные сегодня</p>
+          <h2>Выберите автомобиль и забронируйте слот выдачи</h2>
+        </div>
+        <div class="legend">
+          <span class="legend__dot"></span>
+          <span>Нажмите «Забронировать» — форма откроется сразу</span>
+        </div>
+      </div>
+
+      <div class="car-grid">
+        <article class="car-card">
+          <div class="car-card__top">
+            <span class="pill">Business</span>
+            <span class="price">от 8 900 ₽/сутки</span>
+          </div>
+          <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=1200&q=80" alt="Mercedes-Benz E-Class" class="car-card__image">
+          <h3>Mercedes-Benz E-Class</h3>
+          <p class="muted">Седан · 249 л.с. · 4MATIC</p>
+          <ul class="tags">
+            <li>Без водителя</li>
+            <li>3+ суток — скидка 10%</li>
+            <li>Доставка по городу</li>
+          </ul>
+          <details class="models">
+            <summary>Модели и комплектации</summary>
+            <ul>
+              <li>E200 Avantgarde · кожа · панорама</li>
+              <li>E300 AMG Line · воздух · Burmester</li>
+              <li>E220d · 4MATIC · ассистенты движения</li>
+            </ul>
+          </details>
+          <button class="button" data-book-btn data-car="Mercedes-Benz E-Class" data-price="8 900 ₽">Забронировать</button>
+        </article>
+
+        <article class="car-card">
+          <div class="car-card__top">
+            <span class="pill pill--accent">Electric</span>
+            <span class="price">от 7 500 ₽/сутки</span>
+          </div>
+          <img src="https://images.unsplash.com/photo-1517170655190-7b1adf4c1565?auto=format&fit=crop&w=1200&q=80" alt="Tesla Model Y" class="car-card__image">
+          <h3>Tesla Model Y</h3>
+          <p class="muted">Кроссовер · Long Range · AWD</p>
+          <ul class="tags">
+            <li>Запас хода 480 км</li>
+            <li>Быстрая зарядка в тарифе</li>
+            <li>Пилот и автопарковка</li>
+          </ul>
+          <details class="models">
+            <summary>Модели и комплектации</summary>
+            <ul>
+              <li>Model Y Long Range · белый</li>
+              <li>Model Y Performance · черный</li>
+              <li>Model Y Long Range · синий</li>
+            </ul>
+          </details>
+          <button class="button" data-book-btn data-car="Tesla Model Y" data-price="7 500 ₽">Забронировать</button>
+        </article>
+
+        <article class="car-card">
+          <div class="car-card__top">
+            <span class="pill">SUV</span>
+            <span class="price">от 9 200 ₽/сутки</span>
+          </div>
+          <img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=1200&q=80" alt="BMW X5" class="car-card__image">
+          <h3>BMW X5</h3>
+          <p class="muted">Полный привод · 340 л.с. · M Sport</p>
+          <ul class="tags">
+            <li>Премиум интерьер</li>
+            <li>Пакет ассистентов</li>
+            <li>Зимняя резина</li>
+          </ul>
+          <details class="models">
+            <summary>Модели и комплектации</summary>
+            <ul>
+              <li>X5 xDrive30d · M Sport · белый</li>
+              <li>X5 xDrive40i · Laserlight · серый</li>
+              <li>X5 xDrive45e · гибрид · черный</li>
+            </ul>
+          </details>
+          <button class="button" data-book-btn data-car="BMW X5" data-price="9 200 ₽">Забронировать</button>
+        </article>
+
+        <article class="car-card">
+          <div class="car-card__top">
+            <span class="pill">Комфорт</span>
+            <span class="price">от 4 900 ₽/сутки</span>
+          </div>
+          <img src="https://images.unsplash.com/photo-1489515217757-5fd1be406fef?auto=format&fit=crop&w=1200&q=80" alt="Toyota Camry" class="car-card__image">
+          <h3>Toyota Camry</h3>
+          <p class="muted">Седан · 249 л.с. · Business Pack</p>
+          <ul class="tags">
+            <li>Обогревы и климат 3-зон</li>
+            <li>Адаптивный круиз</li>
+            <li>Тонировка и парктроники</li>
+          </ul>
+          <details class="models">
+            <summary>Модели и комплектации</summary>
+            <ul>
+              <li>Camry 3.5 V6 · Luxe Safety</li>
+              <li>Camry 2.5 · Style Edition</li>
+              <li>Camry 2.5 · Prestige Safety</li>
+            </ul>
+          </details>
+          <button class="button" data-book-btn data-car="Toyota Camry" data-price="4 900 ₽">Забронировать</button>
+        </article>
+
+        <article class="car-card">
+          <div class="car-card__top">
+            <span class="pill pill--accent">Sport</span>
+            <span class="price">от 12 500 ₽/сутки</span>
+          </div>
+          <img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=1200&q=80&sat=-100" alt="Porsche 911 Carrera" class="car-card__image">
+          <h3>Porsche 911 Carrera</h3>
+          <p class="muted">Купе · 385 л.с. · PDK</p>
+          <ul class="tags">
+            <li>Спортпакет Chrono</li>
+            <li>Активная подвеска PASM</li>
+            <li>Спорт-салон с памятью</li>
+          </ul>
+          <details class="models">
+            <summary>Модели и комплектации</summary>
+            <ul>
+              <li>911 Carrera · Guards Red</li>
+              <li>911 Carrera 4 · Agate Grey</li>
+              <li>911 Carrera T · GT Silver</li>
+            </ul>
+          </details>
+          <button class="button" data-book-btn data-car="Porsche 911 Carrera" data-price="12 500 ₽">Забронировать</button>
+        </article>
+
+        <article class="car-card">
+          <div class="car-card__top">
+            <span class="pill">Van</span>
+            <span class="price">от 6 400 ₽/сутки</span>
+          </div>
+          <img src="https://images.unsplash.com/photo-1502877828070-33b167ad6860?auto=format&fit=crop&w=1200&q=80" alt="Volkswagen Multivan" class="car-card__image">
+          <h3>Volkswagen Multivan</h3>
+          <p class="muted">Минивэн · 7 мест · DSG</p>
+          <ul class="tags">
+            <li>Поворотные капитанские кресла</li>
+            <li>Сдвижные двери с электроприводом</li>
+            <li>USB-C в каждом ряду</li>
+          </ul>
+          <details class="models">
+            <summary>Модели и комплектации</summary>
+            <ul>
+              <li>Multivan Comfortline · 2.0 TDI</li>
+              <li>Multivan Highline · 2.0 TSI</li>
+              <li>Multivan 4Motion · Offroad пакет</li>
+            </ul>
+          </details>
+          <button class="button" data-book-btn data-car="Volkswagen Multivan" data-price="6 400 ₽">Забронировать</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="section highlight">
+      <div>
+        <p class="eyebrow">Преимущества</p>
+        <h2>Выдаем авто быстро и без бюрократии</h2>
+        <p class="lede">Оформление занимает 2–3 минуты: загружаете права, подписываете договор онлайн, выбираете точку и время выдачи.</p>
+      </div>
+      <div class="advantages">
+        <article>
+          <h3>Онлайн договор</h3>
+          <p>Электронная подпись, чек и акт — сразу на почту и в мессенджер. Без визита в офис.</p>
+        </article>
+        <article>
+          <h3>Честные тарифы</h3>
+          <p>Все обязательные опции включены. Прозрачные доплаты: второй водитель, детские кресла, трасса без лимита.</p>
+        </article>
+        <article>
+          <h3>Сервис 24/7</h3>
+          <p>Доставка и поддержка круглосуточно. Заменим авто при любом форс-мажоре без доплат.</p>
+        </article>
+        <article>
+          <h3>Корпоративные решения</h3>
+          <p>Подключение к биллингу, отчетные документы, персональные тарифы для команд и ивентов.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <div class="logo">NOVA Drive</div>
+      <p class="muted">Премиальный прокат автомобилей. Доставка по городу и в аэропорт.</p>
+    </div>
+    <div class="footer__links">
+      <a href="fleet.html">Автопарк</a>
+      <a href="about.html">О компании</a>
+      <a href="faq.html">FAQ</a>
+    </div>
+    <div class="footer__contacts">
+      <a href="tel:+78005553535">+7 800 555-35-35</a>
+      <a href="mailto:drive@nova.ru">drive@nova.ru</a>
+      <button class="ghost-button ghost-button--inline" data-open-booking>Забронировать</button>
+    </div>
+  </footer>
+
+  <div class="modal" id="booking-modal" aria-hidden="true">
+    <div class="modal__overlay" data-close-modal></div>
+    <div class="modal__body">
+      <button class="close" aria-label="Закрыть" data-close-modal>&times;</button>
+      <p class="pill">Бронирование</p>
+      <h3>Оставьте заявку — подтвердим за 15 минут</h3>
+      <form id="booking-form" class="form">
+        <label>
+          ФИО
+          <input type="text" name="fullName" placeholder="Иванов Иван Иванович" required>
+        </label>
+        <div class="form__row">
+          <label>
+            Дата начала
+            <input type="date" name="startDate" id="startDate" required>
+          </label>
+          <label>
+            Дата окончания
+            <input type="date" name="endDate" id="endDate" required>
+          </label>
+        </div>
+        <div class="form__row">
+          <label>
+            Телефон
+            <input type="tel" name="phone" placeholder="+7 (999) 000-00-00" required>
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@email.ru" required>
+          </label>
+        </div>
+        <label>
+          Автомобиль
+          <select name="car">
+            <option value="Mercedes-Benz E-Class">Mercedes-Benz E-Class</option>
+            <option value="Tesla Model Y">Tesla Model Y</option>
+            <option value="BMW X5">BMW X5</option>
+            <option value="Toyota Camry">Toyota Camry</option>
+            <option value="Porsche 911 Carrera">Porsche 911 Carrera</option>
+            <option value="Volkswagen Multivan">Volkswagen Multivan</option>
+          </select>
+        </label>
+        <label>
+          Комментарий к заказу (опционально)
+          <textarea name="comment" rows="3" placeholder="Нужна доставка к аэропорту, завтра к 10:00"></textarea>
+        </label>
+        <button type="submit" class="button button--full">Отправить заявку</button>
+        <p class="form__note">Нажимая кнопку, вы соглашаетесь с политикой обработки персональных данных.</p>
+        <p class="form__success" id="form-success" hidden>Заявка отправлена. Менеджер свяжется с вами в течение 15 минут.</p>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
